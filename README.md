@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Tanishshah-commits/leetcode/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Tanishshah-commits/leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Tanishshah-commits/leetcode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Tanishshah-commits/leetcode/tree/master/0189-rotate-array) |
@@ -194,6 +195,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Tanishshah-commits/leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Tanishshah-commits/leetcode/tree/master/0050-powx-n) |
 ## Bit Manipulation
 |  |
@@ -264,4 +266,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Tanishshah-commits/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Tanishshah-commits/leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
