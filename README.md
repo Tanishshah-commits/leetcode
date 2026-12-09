@@ -32,6 +32,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/Tanishshah-commits/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Tanishshah-commits/leetcode/tree/master/0567-permutation-in-string) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Tanishshah-commits/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0796-rotate-string](https://github.com/Tanishshah-commits/leetcode/tree/master/0796-rotate-string) |
 | [0806-number-of-lines-to-write-string](https://github.com/Tanishshah-commits/leetcode/tree/master/0806-number-of-lines-to-write-string) |
 | [0844-backspace-string-compare](https://github.com/Tanishshah-commits/leetcode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Tanishshah-commits/leetcode/tree/master/1021-remove-outermost-parentheses) |
@@ -270,4 +271,8 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Tanishshah-commits/leetcode/tree/master/0002-add-two-numbers) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Tanishshah-commits/leetcode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
